@@ -22,7 +22,7 @@
       <rect x="-76" y="-43" width="152" height="86" fill="#FF2A85" stroke="#000" stroke-width="3.5"/>
       <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
       <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">PRIME TIME</text>
-      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">18:00</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">19:00</text>
       <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">PEAK HOUR</text>
       <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
         <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
@@ -37,7 +37,7 @@
       <rect x="-76" y="-43" width="152" height="86" fill="#4D96FF" stroke="#000" stroke-width="3.5"/>
       <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
       <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">POLYGLOT</text>
-      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">7</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">13</text>
       <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">LANGUAGES</text>
       <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
         <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
@@ -52,7 +52,7 @@
       <rect x="-76" y="-43" width="152" height="86" fill="#23A094" stroke="#000" stroke-width="3.5"/>
       <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
       <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">SHIPPER</text>
-      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">104</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">199</text>
       <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">COMMIT SAMPLE</text>
       <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
         <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
@@ -67,7 +67,7 @@
       <rect x="-76" y="-43" width="152" height="86" fill="#FF90E8" stroke="#000" stroke-width="3.5"/>
       <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
       <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">EXPLORER</text>
-      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">13</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">15</text>
       <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">PUBLIC REPOS</text>
       <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
@@ -82,7 +82,7 @@
       <rect x="-76" y="-43" width="152" height="86" fill="#FFDE00" stroke="#000" stroke-width="3.5"/>
       <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
       <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">FOCUS RUN</text>
-      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">19h</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">8h</text>
       <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">LONGEST ACTIVE RUN</text>
       <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
         <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>

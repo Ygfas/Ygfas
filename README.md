@@ -17,10 +17,17 @@
 
 <!-- ================= 03. RETRO ANIME CASSETTE DECK (collapsed easter egg) ================= -->
 <details>
-<summary><b>▸ CASSETTE DECK // LO-FI SESSION</b></summary>
+<summary><b>▸ CASSETTE DECK // PLAY THE THEME</b></summary>
 <br/>
 
-<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/music-player.svg" alt="Anime Lo-Fi Cassette Audio Deck" width="100%" />
+<a href="https://www.youtube.com/watch?v=vMm5b5ZIZhE" target="_blank">
+  <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/music-player.svg" alt="Theme song — RADWIMPS Sparkle (Your Name OST)" width="100%" />
+</a>
+
+**TRACKLIST** — [Sparkle · Your Name](https://www.youtube.com/watch?v=vMm5b5ZIZhE) ·
+[Resonance · HOME](https://www.youtube.com/watch?v=8GW6sLrK40k) ·
+[Lofi Girl · 24/7 radio](https://www.youtube.com/watch?v=jfKfPfyJRdk) ·
+[Sincerely · Violet Evergarden](https://www.youtube.com/watch?v=uwph0dv9E6U)
 
 </details>
 
