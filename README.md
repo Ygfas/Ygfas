@@ -1,7 +1,10 @@
 <div align="center">
 
 <!-- ================= 01. HERO NEOBRUTALISM BANNER ================= -->
-<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/hero-banner.svg" alt="YGFAS Neo-Brutalism Anime Hero Banner" width="100%" />
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/hero-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/hero-banner.svg" alt="YGFAS Neo-Brutalism Anime Hero Banner" width="100%" />
+</picture>
 
 <br/>
 
@@ -221,6 +224,17 @@ terminal_command: "Warping with Starship & Zsh"
 </table>
 
 </div>
+
+<br/>
+
+<!-- ================= 10b. CHARACTER SHEET (collapsed) ================= -->
+<details>
+<summary><b>▸ CHARACTER SHEET // 能力値</b></summary>
+<br/>
+
+<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/anime-character.svg" alt="YGFAS Anime Cyber Character Card" width="100%" />
+
+</details>
 
 <br/>
 

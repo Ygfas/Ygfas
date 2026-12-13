@@ -1,0 +1,133 @@
+<svg width="100%" viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="m-halftone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.3" fill="#000" opacity="0.12"/>
+    </pattern>
+    <pattern id="m-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#000" stroke-width="1" opacity="0.06"/>
+    </pattern>
+    <style>
+      .m-cursor { animation: mBlink 0.9s steps(1) infinite; }
+      @keyframes mBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="480" height="420" fill="#FFFDF5"/>
+  <rect width="480" height="420" fill="url(#m-grid)"/>
+  <rect width="480" height="420" fill="url(#m-halftone)"/>
+
+  <!-- Manga speedlines -->
+  <g stroke="#000" stroke-width="2" opacity="0.07">
+    <line x1="-60" y1="420" x2="120" y2="0"/>
+    <line x1="60" y1="420" x2="240" y2="0"/>
+    <line x1="300" y1="420" x2="480" y2="0"/>
+    <line x1="400" y1="420" x2="560" y2="0"/>
+  </g>
+
+  <!-- Corner accents -->
+  <rect x="14" y="24" width="16" height="16" fill="#FF6B6B" stroke="#000" stroke-width="2.5"/>
+  <rect x="38" y="24" width="16" height="16" fill="#FFDE00" stroke="#000" stroke-width="2.5"/>
+  <rect x="62" y="24" width="16" height="16" fill="#23A094" stroke="#000" stroke-width="2.5"/>
+  <text x="466" y="38" text-anchor="end" font-family="'Space Mono', monospace" font-size="11" font-weight="900" fill="#FF2A85" letter-spacing="2">MOBILE // 電脳</text>
+
+  <!-- Main card -->
+  <rect x="24" y="64" width="440" height="322" fill="#000"/>
+  <rect x="16" y="56" width="440" height="322" fill="#FFDE00" stroke="#000" stroke-width="5"/>
+
+  <!-- Kicker -->
+  <rect x="44" y="82" width="136" height="24" fill="#000"/>
+  <text x="112" y="99" text-anchor="middle" font-family="'Space Mono', monospace" font-size="11" font-weight="900" fill="#FFFDF5" letter-spacing="2">「超・創造」</text>
+
+  <!-- Name -->
+  <text x="50" y="176" font-size="66" font-weight="900" fill="#FF2A85" letter-spacing="-2">YGFAS</text>
+  <text x="44" y="170" font-size="66" font-weight="900" fill="#000" letter-spacing="-2">YGFAS</text>
+
+  <!-- Stride underline -->
+  <rect x="44" y="186" width="380" height="9" fill="#000"/>
+  <rect x="44" y="186" width="150" height="9" fill="#FF2A85"/>
+  <rect x="194" y="186" width="70" height="9" fill="#4D96FF"/>
+
+  <!-- Stack pills -->
+  <g transform="translate(44, 210)">
+    <rect x="4" y="4" width="368" height="34" fill="#000"/>
+    <rect x="0" y="0" width="368" height="34" fill="#000" stroke="#000" stroke-width="3"/>
+    <rect x="0" y="0" width="10" height="34" fill="#FF2A85"/>
+    <text x="24" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="800" fill="#FFDE00" letter-spacing="1.6">FRONTEND &amp; CREATIVE ENGINEER</text>
+  </g>
+  <g transform="translate(44, 254)">
+    <rect x="4" y="4" width="368" height="34" fill="#000"/>
+    <rect x="0" y="0" width="368" height="34" fill="#FF90E8" stroke="#000" stroke-width="3"/>
+    <rect x="0" y="0" width="10" height="34" fill="#000"/>
+    <text x="24" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="800" fill="#000" letter-spacing="1.6">⚡ NEXT.JS • REACT • TS</text>
+  </g>
+  <g transform="translate(44, 298)">
+    <rect x="4" y="4" width="368" height="34" fill="#000"/>
+    <rect x="0" y="0" width="368" height="34" fill="#23A094" stroke="#000" stroke-width="3"/>
+    <rect x="0" y="0" width="10" height="34" fill="#000"/>
+    <text x="24" y="22" font-family="'Space Mono', monospace" font-size="12" font-weight="800" fill="#FFFDF5" letter-spacing="1.6">✨ TAILWIND • THREE.JS • MOTION</text>
+  </g>
+
+  <!-- Status strip -->
+  <g transform="translate(44, 344)">
+    <rect x="0" y="0" width="286" height="26" fill="#FFFDF5" stroke="#000" stroke-width="3"/>
+    <circle cx="18" cy="13" r="5" fill="#00F5A0" stroke="#000" stroke-width="2">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18" font-family="'Space Mono', monospace" font-size="11" font-weight="900" fill="#000" letter-spacing="1.4">OVERCLOCKED // 覚醒</text>
+    <rect x="296" y="0" width="72" height="26" fill="#000"/>
+    <text x="332" y="18" text-anchor="middle" font-family="'Space Mono', monospace" font-size="11" font-weight="900" fill="#FFDE00" letter-spacing="1">LVL.99</text>
+  </g>
+
+  <!-- Blinking cursor -->
+  <rect x="412" y="332" width="7" height="16" fill="#000" class="m-cursor"/>
+
+  <!-- Rotating star -->
+  <g transform="translate(430, 84)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+      <polygon points="0,-15 5,-5 15,0 5,5 0,15 -5,5 -15,0 -5,-5" fill="#FF2A85" stroke="#000" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="3" fill="#FFFDF5" stroke="#000" stroke-width="1.5"/>
+    </g>
+  </g>
+
+  <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
+  <defs><clipPath id="sakura-clip-480x420"><rect x="0" y="0" width="480.0" height="420.0"/></clipPath></defs>
+  <g clip-path="url(#sakura-clip-480x420)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="155 -14; 99 436" dur="10.8s" begin="-0.8s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.7s" begin="-0.8s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.0)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="28 -14; 29 436" dur="7.7s" begin="-3.3s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.3s" begin="-3.3s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.85)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="204 -14; 256 436" dur="8.1s" begin="-1.8s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.1s" begin="-1.8s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.32)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="277 -14; 260 436" dur="12.4s" begin="-0.6s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.3s" begin="-0.6s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.96)"/>
+      </g>
+    </g>
+  </g>
+</svg>

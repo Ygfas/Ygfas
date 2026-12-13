@@ -11,7 +11,9 @@ or falls back gracefully to public endpoints / computed snapshots.
 """
 
 import os
+import sys
 import json
+import random
 import urllib.request
 import datetime
 
@@ -239,7 +241,7 @@ def generate_github_stats_svg(data, output_path):
       覚醒 LEVEL
     </text>
   </g>
-</svg>"""
+{petal_layer(450, 230, 4, seed=31)}</svg>"""
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
@@ -331,7 +333,7 @@ def generate_top_langs_svg(data, output_path):
 
   <!-- Language List Grid -->
   {''.join(rows_svg)}
-</svg>"""
+{petal_layer(450, 230, 4, seed=43)}</svg>"""
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
@@ -434,11 +436,65 @@ def generate_activity_graph_svg(data, output_path):
 
   <!-- Column Bars and Day Indicators -->
   {''.join(col_bars)}
-</svg>"""
+{petal_layer(920, 250, 6, seed=11)}</svg>"""
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"Wrote {output_path}")
+
+PETAL_COLORS = ["#FF90E8", "#FF2A85", "#FFC2E2"]
+
+
+def petal_layer(width, height, count=6, seed=7):
+    """Ambient sakura rain drawn as the topmost layer, clipped to the canvas."""
+    rnd = random.Random(seed)
+    clip_id = f"sakura-clip-{int(width)}x{int(height)}"
+    petals = []
+    for i in range(count):
+        x = round(rnd.uniform(0, width))
+        drift = round(rnd.uniform(-80, 80))
+        dur = round(rnd.uniform(7.5, 12.5), 1)
+        begin = round(rnd.uniform(0, dur), 1)
+        rot = round(rnd.uniform(4, 9), 1)
+        scale = round(rnd.uniform(0.8, 1.35), 2)
+        col = PETAL_COLORS[i % len(PETAL_COLORS)]
+        direction = "reverse" if i % 2 else "normal"
+        petals.append(f"""
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="{x} {-14}; {x + drift} {int(height) + 16}" dur="{dur}s" begin="-{begin}s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="{rot}s" begin="-{begin}s" repeatCount="indefinite" direction="{direction}"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="{col}" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale({scale})"/>
+      </g>
+    </g>""")
+    return f"""
+  <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
+  <defs><clipPath id="{clip_id}"><rect x="0" y="0" width="{width}" height="{height}"/></clipPath></defs>
+  <g clip-path="url(#{clip_id})">{''.join(petals)}
+  </g>
+"""
+
+
+def inject_petals(path):
+    """Add the sakura layer to an existing static svg (idempotent)."""
+    with open(path, encoding="utf-8") as f:
+        svg = f.read()
+    if "sakura-layer:v1" in svg:
+        return False
+    import re
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg)
+    if not m:
+        return False
+    w, h = float(m.group(1)), float(m.group(2))
+    layer = petal_layer(w, h, 6 if w >= 800 else 4)
+    head, _, tail = svg.rpartition("</svg>")
+    if not _:
+        return False
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(head + layer + "</svg>" + tail)
+    return True
 
 
 def _short_repo(name):
@@ -557,7 +613,7 @@ def generate_system_log_svg(data, output_path):
   {''.join(bars)}
   {''.join(ticks)}
   <text x="876" y="92" text-anchor="end" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#000">PEAK {peak_at:02d}:00 · {peak_all} COMMITS</text>
-</svg>"""
+{petal_layer(920, 250, 6, seed=23)}</svg>"""
 
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
@@ -575,4 +631,9 @@ def main():
     print("All assets generated successfully!")
 
 if __name__ == "__main__":
-    main()
+    if "--inject-petals" in sys.argv:
+        targets = [a for a in sys.argv[1:] if a != "--inject-petals"]
+        for t in targets:
+            print(("petals added  " if inject_petals(t) else "already has it "), t)
+    else:
+        main()
