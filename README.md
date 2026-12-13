@@ -42,17 +42,6 @@
 <!-- Neobrutalist ID Card (self-hosted SVG, no third-party dependency) -->
 <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/id-card.svg" width="100%" alt="Ygfas ID Card" />
 
-<br/><br/>
-
-```yaml
-character_id: "Ygfas"
-level: "99 (Awakened)"
-class: "Frontend Sorcerer"
-domain: "Interactive Canvas"
-status: "Overclocked ⚡"
-mana_source: "Matcha & Coffee"
-```
-
 </td>
 <td width="4%"></td>
 <td width="60%" valign="top">
@@ -68,17 +57,11 @@ Whether crafting buttery-smooth interactive components, engineering resilient ar
 
 <br/>
 
-```yaml
-specialty: "Visual Design, Creative Interfaces & Next-Gen Frontends"
-current_focus: ["Next.js App Router", "React Hooks", "Three.js Canvas", "Shader Magic"]
-favorite_anime: 
-  - "Violet Evergarden"
-  - "Cyberpunk: Edgerunners"
-  - "Spy × Family"
-  - "Your Name (Kimi no Na wa)"
-weapon_of_choice: "VS Code + One Dark Pro + JetBrains Mono"
-terminal_command: "Warping with Starship & Zsh"
-```
+- **Specialty** — visual design, creative interfaces, next-gen frontends
+- **Current focus** — Next.js App Router · React Hooks · Three.js canvas · shaders
+- **Favorite anime** — Violet Evergarden · Cyberpunk: Edgerunners · Spy × Family · Your Name
+- **Weapon of choice** — VS Code + One Dark Pro + JetBrains Mono
+- **Terminal** — Starship + Zsh
 
 > **"The code you write today is the legacy you leave tomorrow."**  
 > *— Inspired by Violet Evergarden*
@@ -86,6 +69,19 @@ terminal_command: "Warping with Starship & Zsh"
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+```yaml
+character_id: "Ygfas"
+level: "99 (Awakened)"
+class: "Frontend Sorcerer"
+domain: "Interactive Canvas"
+status: "Overclocked ⚡"
+mana_source: "Matcha & Coffee"
+```
+
+</div>
 
 <br/>
 

@@ -621,26 +621,31 @@ def generate_system_log_svg(data, output_path):
 
 
 
-def generate_achievements_svg(data, output_path):
-    """Derived milestone shelf: every badge is computed from live data, not decorative."""
+def achievement_values(data):
+    """Pure derivation: (label, value, sublabel, color) x5. No I/O, so it can be tested."""
     hours = data.get("commit_hours") or [0] * 24
     peak_h = hours.index(max(hours)) if any(hours) else 0
     night = peak_h >= 20 or peak_h <= 3
-    langs = len(data.get("lang_bytes") or {})
-    commits = data.get("commits", 0)
-    repos = data.get("repos", 0)
     run = best = 0
     for v in list(hours) + [0]:
         run = run + 1 if v > 0 else 0
         best = max(best, run)
 
-    medals = [
+    langs = len(data.get("lang_bytes") or {})
+    commits = data.get("commits", 0)
+    repos = data.get("repos", 0)
+
+    return [
         ("NIGHT OWL" if night else "PRIME TIME", f"{peak_h:02d}:00", "PEAK HOUR", "#FF2A85"),
         ("POLYGLOT", str(langs), "LANGUAGES", "#4D96FF"),
         ("SHIPPER", str(commits), "COMMIT SAMPLE", "#23A094"),
         ("EXPLORER", str(repos), "PUBLIC REPOS", "#FF90E8"),
         ("FOCUS RUN", f"{best}h", "LONGEST ACTIVE RUN", "#FFDE00"),
     ]
+
+
+def generate_achievements_svg(data, output_path):
+    medals = achievement_values(data)
 
     W, BOX_H = 152, 86
     GAP = 12
@@ -702,8 +707,44 @@ def main():
     generate_achievements_svg(data, "assets/achievements.svg")
     print("All assets generated successfully!")
 
+def _selftest():
+    # petal layer: count, clip, marker
+    layer = petal_layer(920, 250, 6, seed=1)
+    assert layer.count("<animateTransform") == 12, "expect 2 transforms per petal"
+    assert layer.count("<path") == 6
+    assert "clipPath" in layer and "sakura-layer:v1" in layer
+    assert petal_layer(450, 230, 4).count("<path") == 4
+
+    # inject is idempotent
+    import tempfile
+    tmp = os.path.join(tempfile.mkdtemp(), "t.svg")
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write('<svg width="100%" viewBox="0 0 920 100"><rect width="920" height="100"/></svg>')
+    assert inject_petals(tmp) is True
+    assert inject_petals(tmp) is False, "second inject must be a no-op"
+    with open(tmp, encoding="utf-8") as f:
+        assert f.read().count("sakura-layer:v1") == 1
+
+    # achievements derivation: prime-time day shift
+    d = {"commit_hours": [0] * 8 + [3] * 5 + [0] * 11, "lang_bytes": {"Python": 1, "Go": 2},
+         "commits": 42, "repos": 7}
+    med = achievement_values(d)
+    assert med[0][0] == "PRIME TIME" and med[0][1] == "08:00", med[0]
+    assert med[4][1] == "5h", f"focus run should be 5h, got {med[4][1]}"
+    assert med[1][1] == "2" and med[2][1] == "42" and med[3][1] == "7"
+
+    # achievements derivation: night owl branch
+    night = dict(d, commit_hours=[0] * 23 + [9])
+    assert achievement_values(night)[0][0] == "NIGHT OWL"
+    empty = achievement_values({"commit_hours": [0] * 24, "lang_bytes": {}, "commits": 0, "repos": 0})
+    assert empty[4][1] == "0h" and empty[0][1] == "00:00"
+    print("selftest OK")
+
+
 if __name__ == "__main__":
-    if "--inject-petals" in sys.argv:
+    if "--selftest" in sys.argv:
+        _selftest()
+    elif "--inject-petals" in sys.argv:
         targets = [a for a in sys.argv[1:] if a != "--inject-petals"]
         for t in targets:
             print(("petals added  " if inject_petals(t) else "already has it "), t)

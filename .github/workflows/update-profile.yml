@@ -21,6 +21,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Selftest generators
+        run: python scripts/generate_assets.py --selftest
+
       - name: Generate Dynamic SVGs (Stats, Languages, Activity Radar)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
