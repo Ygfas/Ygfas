@@ -620,6 +620,77 @@ def generate_system_log_svg(data, output_path):
     print(f"Wrote {output_path}")
 
 
+
+def generate_achievements_svg(data, output_path):
+    """Derived milestone shelf: every badge is computed from live data, not decorative."""
+    hours = data.get("commit_hours") or [0] * 24
+    peak_h = hours.index(max(hours)) if any(hours) else 0
+    night = peak_h >= 20 or peak_h <= 3
+    langs = len(data.get("lang_bytes") or {})
+    commits = data.get("commits", 0)
+    repos = data.get("repos", 0)
+    run = best = 0
+    for v in list(hours) + [0]:
+        run = run + 1 if v > 0 else 0
+        best = max(best, run)
+
+    medals = [
+        ("NIGHT OWL" if night else "PRIME TIME", f"{peak_h:02d}:00", "PEAK HOUR", "#FF2A85"),
+        ("POLYGLOT", str(langs), "LANGUAGES", "#4D96FF"),
+        ("SHIPPER", str(commits), "COMMIT SAMPLE", "#23A094"),
+        ("EXPLORER", str(repos), "PUBLIC REPOS", "#FF90E8"),
+        ("FOCUS RUN", f"{best}h", "LONGEST ACTIVE RUN", "#FFDE00"),
+    ]
+
+    W, BOX_H = 152, 86
+    GAP = 12
+    total = len(medals) * W + (len(medals) - 1) * GAP
+    x0 = (904 - total) / 2
+
+    items = []
+    for i, (label, value, sub, col) in enumerate(medals):
+        cx = x0 + W / 2 + i * (W + GAP)
+        begin = 0.1 + i * 0.12
+        items.append(f"""
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="{begin:.2f}s" fill="freeze"/>
+    <g transform="translate({cx:.1f}, 97)">
+      <animateTransform attributeName="transform" type="translate" values="{cx:.1f} 112; {cx:.1f} 97" dur="0.4s" begin="{begin:.2f}s" fill="freeze"/>
+      <rect x="-70" y="-37" width="{W}" height="{BOX_H}" fill="#000"/>
+      <rect x="-76" y="-43" width="{W}" height="{BOX_H}" fill="{col}" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="{W}" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">{label}</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">{value}</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">{sub}</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="{1.2 + i * 0.3:.1f}s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>""")
+
+    svg = f"""<svg width="920" height="160" viewBox="0 0 920 160" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="ach-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.3" fill="#000" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect x="8" y="8" width="904" height="144" fill="#000"/>
+  <rect x="0" y="0" width="904" height="144" fill="#FFFDF5" stroke="#000" stroke-width="4"/>
+  <rect x="0" y="0" width="904" height="144" fill="url(#ach-dots)"/>
+
+  <rect x="0" y="0" width="904" height="40" fill="#000" stroke="#000" stroke-width="3"/>
+  <rect x="0" y="0" width="14" height="40" fill="#FFDE00"/>
+  <text x="28" y="26" font-family="'Space Mono', monospace" font-size="14" font-weight="900" fill="#FFDE00" letter-spacing="1.6">🏅 ACHIEVEMENTS // 実績解除</text>
+  <text x="876" y="26" text-anchor="end" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" letter-spacing="1.2">DERIVED FROM LIVE DATA</text>
+  {''.join(items)}
+{petal_layer(920, 160, 6, seed=57)}</svg>"""
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(svg)
+    print(f"Wrote {output_path}")
+
+
 def main():
     print("Collecting GitHub data for Ygfas...")
     data = get_stats_data()
@@ -628,6 +699,7 @@ def main():
     generate_top_langs_svg(data, "assets/top-langs.svg")
     generate_activity_graph_svg(data, "assets/activity-graph.svg")
     generate_system_log_svg(data, "assets/system-log.svg")
+    generate_achievements_svg(data, "assets/achievements.svg")
     print("All assets generated successfully!")
 
 if __name__ == "__main__":

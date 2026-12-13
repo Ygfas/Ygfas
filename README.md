@@ -202,6 +202,15 @@ terminal_command: "Warping with Starship & Zsh"
 
 <br/>
 
+<!-- ================= 09c. ACHIEVEMENTS (derived from live data) ================= -->
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/achievements.svg" width="100%" alt="Derived achievement badges" />
+
+</div>
+
+<br/>
+
 <!-- ================= 10. SECTION: CONTRIBUTION SNAKE ================= -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/section-snake.svg" alt="Contribution Snake Section" />

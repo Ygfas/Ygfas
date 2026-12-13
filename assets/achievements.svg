@@ -1,0 +1,151 @@
+<svg width="920" height="160" viewBox="0 0 920 160" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="ach-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.3" fill="#000" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect x="8" y="8" width="904" height="144" fill="#000"/>
+  <rect x="0" y="0" width="904" height="144" fill="#FFFDF5" stroke="#000" stroke-width="4"/>
+  <rect x="0" y="0" width="904" height="144" fill="url(#ach-dots)"/>
+
+  <rect x="0" y="0" width="904" height="40" fill="#000" stroke="#000" stroke-width="3"/>
+  <rect x="0" y="0" width="14" height="40" fill="#FFDE00"/>
+  <text x="28" y="26" font-family="'Space Mono', monospace" font-size="14" font-weight="900" fill="#FFDE00" letter-spacing="1.6">🏅 ACHIEVEMENTS // 実績解除</text>
+  <text x="876" y="26" text-anchor="end" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" letter-spacing="1.2">DERIVED FROM LIVE DATA</text>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.10s" fill="freeze"/>
+    <g transform="translate(124.0, 97)">
+      <animateTransform attributeName="transform" type="translate" values="124.0 112; 124.0 97" dur="0.4s" begin="0.10s" fill="freeze"/>
+      <rect x="-70" y="-37" width="152" height="86" fill="#000"/>
+      <rect x="-76" y="-43" width="152" height="86" fill="#FF2A85" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">PRIME TIME</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">18:00</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">PEAK HOUR</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.22s" fill="freeze"/>
+    <g transform="translate(288.0, 97)">
+      <animateTransform attributeName="transform" type="translate" values="288.0 112; 288.0 97" dur="0.4s" begin="0.22s" fill="freeze"/>
+      <rect x="-70" y="-37" width="152" height="86" fill="#000"/>
+      <rect x="-76" y="-43" width="152" height="86" fill="#4D96FF" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">POLYGLOT</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">7</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">LANGUAGES</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.34s" fill="freeze"/>
+    <g transform="translate(452.0, 97)">
+      <animateTransform attributeName="transform" type="translate" values="452.0 112; 452.0 97" dur="0.4s" begin="0.34s" fill="freeze"/>
+      <rect x="-70" y="-37" width="152" height="86" fill="#000"/>
+      <rect x="-76" y="-43" width="152" height="86" fill="#23A094" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">SHIPPER</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">104</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">COMMIT SAMPLE</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.46s" fill="freeze"/>
+    <g transform="translate(616.0, 97)">
+      <animateTransform attributeName="transform" type="translate" values="616.0 112; 616.0 97" dur="0.4s" begin="0.46s" fill="freeze"/>
+      <rect x="-70" y="-37" width="152" height="86" fill="#000"/>
+      <rect x="-76" y="-43" width="152" height="86" fill="#FF90E8" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">EXPLORER</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">13</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">PUBLIC REPOS</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="0.58s" fill="freeze"/>
+    <g transform="translate(780.0, 97)">
+      <animateTransform attributeName="transform" type="translate" values="780.0 112; 780.0 97" dur="0.4s" begin="0.58s" fill="freeze"/>
+      <rect x="-70" y="-37" width="152" height="86" fill="#000"/>
+      <rect x="-76" y="-43" width="152" height="86" fill="#FFDE00" stroke="#000" stroke-width="3.5"/>
+      <rect x="-76" y="-43" width="152" height="10" fill="#000"/>
+      <text x="0" y="-16" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="900" fill="#000" letter-spacing="1.2">FOCUS RUN</text>
+      <text x="0" y="14" text-anchor="middle" font-family="'Space Mono', monospace" font-size="24" font-weight="900" fill="#000" letter-spacing="-0.5">19h</text>
+      <text x="0" y="34" text-anchor="middle" font-family="'Space Mono', monospace" font-size="8.5" font-weight="700" fill="#111" opacity="0.8">LONGEST ACTIVE RUN</text>
+      <circle cx="-62" cy="28" r="4" fill="#00F5A0" stroke="#000" stroke-width="1.6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
+  <defs><clipPath id="sakura-clip-920x160"><rect x="0" y="0" width="920" height="160"/></clipPath></defs>
+  <g clip-path="url(#sakura-clip-920x160)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="39 -14; 53 176" dur="7.6s" begin="-3.9s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.9s" begin="-3.9s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.96)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="896 -14; 918 176" dur="11.9s" begin="-0.2s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.7s" begin="-0.2s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.08)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="556 -14; 536 176" dur="12.4s" begin="-8.1s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.6s" begin="-8.1s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.18)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="503 -14; 553 176" dur="10.6s" begin="-6.0s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.7s" begin="-6.0s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.11)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="142 -14; 156 176" dur="9.6s" begin="-7.3s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.9s" begin="-7.3s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.0)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="477 -14; 432 176" dur="12.4s" begin="-10.6s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.0s" begin="-10.6s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.92)"/>
+      </g>
+    </g>
+  </g>
+</svg>
