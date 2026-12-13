@@ -12,13 +12,14 @@
 
 <br/><br/>
 
-<!-- ================= 03. ANIME CYBER CHARACTER CARD HUD ================= -->
-<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/anime-character.svg" alt="YGFAS Anime Cyber Character Card" width="100%" />
+<!-- ================= 03. RETRO ANIME CASSETTE DECK (collapsed easter egg) ================= -->
+<details>
+<summary><b>▸ CASSETTE DECK // LO-FI SESSION</b></summary>
+<br/>
 
-<br/><br/>
-
-<!-- ================= 04. RETRO ANIME CASSETTE AUDIO DECK ================= -->
 <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/music-player.svg" alt="Anime Lo-Fi Cassette Audio Deck" width="100%" />
+
+</details>
 
 </div>
 
@@ -168,9 +169,6 @@ terminal_command: "Warping with Starship & Zsh"
 
 <br/><br/>
 
-<!-- Real-time Streak Stats with Neobrutalism Tokyo Night Theme -->
-<img height="185" src="https://streak-stats.demolab.com/?user=Ygfas&background=FFFDF5&border=000000&border_radius=0&stroke=000000&ring=FF2A85&fire=FF2A85&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=000000&dates=000000" alt="Streak Stats" />
-
 </div>
 
 <br/>
@@ -204,7 +202,10 @@ terminal_command: "Warping with Starship & Zsh"
 <tr>
 <td>
   <!-- Snake contribution grid generated automatically by snake.yml -->
-  <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/output/github-contribution-grid-snake.svg" alt="Contribution Grid Snake Animation" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ygfas/Ygfas/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/output/github-contribution-grid-snake.svg" alt="Contribution Grid Snake Animation" width="100%" />
+  </picture>
 </td>
 </tr>
 </table>
