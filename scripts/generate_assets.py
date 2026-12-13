@@ -4,6 +4,7 @@ Generate ultra-aesthetic Neo-Brutalism + Anime SVGs for:
 1. assets/github-stats.svg
 2. assets/top-langs.svg
 3. assets/activity-graph.svg
+4. assets/system-log.svg (live event feed + 24h commit rhythm)
 
 Takes data live from GitHub API if GITHUB_TOKEN is available,
 or falls back gracefully to public endpoints / computed snapshots.
@@ -34,7 +35,9 @@ FALLBACK_DATA = {
         "C++": 25191,
         "PHP": 23354,
     },
-    "events": []
+    "events": [],
+    # commits sampled by hour of day (WIB / UTC+7), used by the system-log panel
+    "commit_hours": [1,0,0,0,0,1,2,3,2,1,2,3,5,6,4,3,4,6,8,7,5,4,3,2]
 }
 
 def fetch_json(url):
@@ -66,6 +69,7 @@ def get_stats_data():
     total_forks = 0
     lang_bytes = {}
     total_commits = 0
+    commit_hours = [0] * 24
 
     for r in repos:
         total_stars += r.get("stargazers_count", 0)
@@ -84,6 +88,13 @@ def get_stats_data():
             cmts = fetch_json(c_url)
             if isinstance(cmts, list):
                 total_commits += len(cmts)
+                for c in cmts:
+                    try:
+                        iso = c["commit"]["author"]["date"]
+                        hour = (datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").hour + 7) % 24
+                        commit_hours[hour] += 1
+                    except Exception:
+                        pass
 
     if total_commits == 0:
         total_commits = FALLBACK_DATA["commits"]
@@ -100,7 +111,8 @@ def get_stats_data():
         "followers": followers,
         "following": following,
         "lang_bytes": lang_bytes,
-        "events": events
+        "events": events,
+        "commit_hours": commit_hours if sum(commit_hours) else FALLBACK_DATA["commit_hours"]
     }
 
 def generate_github_stats_svg(data, output_path):
@@ -428,6 +440,130 @@ def generate_activity_graph_svg(data, output_path):
         f.write(svg)
     print(f"Wrote {output_path}")
 
+
+def _short_repo(name):
+    return name.split("/", 1)[-1] if "/" in name else name
+
+
+def _rel_time(iso):
+    try:
+        t = datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ")
+    except Exception:
+        return "-"
+    delta = datetime.datetime.utcnow() - t
+    secs = int(delta.total_seconds())
+    if secs < 3600:
+        return f"{max(secs // 60, 1)}m"
+    if secs < 86400:
+        return f"{secs // 3600}h"
+    return f"{secs // 86400}d"
+
+
+def generate_system_log_svg(data, output_path):
+    """Live transmission log + 24h commit-rhythm histogram (one panel, two stats)."""
+    import html as _html
+
+    events = [e for e in data.get("events", []) if e.get("type") in ("PushEvent", "CreateEvent", "PullRequestEvent")]
+    rows = []
+    for e in events[:3]:
+        kind = {"PushEvent": "PUSH", "CreateEvent": "NEW REPO", "PullRequestEvent": "PR"}.get(e.get("type"), "EVENT")
+        repo = _html.escape(_short_repo(e.get("repo", {}).get("name", "unknown")))
+        when = _rel_time(e.get("created_at", ""))
+        rows.append((repo, kind, when))
+    while len(rows) < 3:
+        rows.append(("awaiting-signal", "IDLE", "-"))
+
+    hours = data.get("commit_hours") or [0] * 24
+    hours = (list(hours) + [0] * 24)[:24]
+    peak_h = max(hours) or 1
+    peak_all = max(hours)
+    peak_at = hours.index(peak_h)
+
+    BASE = 200
+    MAXH = 100
+    X0 = 576
+    BARW = 10
+    GAP = 2.6
+    colors = ["#4D96FF", "#23A094", "#FF90E8", "#FF2A85"]
+
+    log_lines = []
+    for i, (repo, kind, when) in enumerate(rows):
+        y = 104 + i * 28
+        delay = 0.15 * i
+        log_lines.append(f"""
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="{delay:.2f}s" fill="freeze"/>
+      <text x="28" y="{y}" font-family="'Space Mono', monospace" font-size="12.5" font-weight="900" fill="#000">▸ {repo}</text>
+      <rect x="288" y="{y - 12}" width="88" height="17" fill="#000"/>
+      <text x="332" y="{y}" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" text-anchor="middle">{kind}</text>
+      <text x="470" y="{y}" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-{when}</text>
+    </g>""")
+
+    bars = []
+    for h in range(24):
+        val = hours[h]
+        bh = 6 if val == 0 else max(6, round(val / peak_h * MAXH))
+        bx = X0 + h * (BARW + GAP)
+        by = BASE - bh
+        col = colors[h // 6]
+        begin = 0.02 * h
+        bars.append(f"""
+    <rect x="{bx:.1f}" y="{BASE}" width="{BARW}" height="0" fill="{col}" stroke="#000" stroke-width="1.6">
+      <animate attributeName="height" from="0" to="{bh}" dur="0.5s" begin="{begin:.2f}s" fill="freeze"/>
+      <animate attributeName="y" from="{BASE}" to="{by}" dur="0.5s" begin="{begin:.2f}s" fill="freeze"/>
+    </rect>""")
+
+    ticks = []
+    for h in (0, 6, 12, 18, 23):
+        tx = X0 + h * (BARW + GAP) + BARW / 2
+        ticks.append(f"""<text x="{tx:.1f}" y="216" text-anchor="middle" font-family="'Space Mono', monospace" font-size="9" font-weight="700" fill="#555">{h:02d}</text>""")
+
+    svg = f"""<svg width="920" height="250" viewBox="0 0 920 250" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="log-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#000" stroke-width="0.8" opacity="0.07"/>
+    </pattern>
+    <style>
+      .log-caret {{ animation: logBlink 1s steps(1) infinite; }}
+      @keyframes logBlink {{ 0%, 49% {{ opacity: 1; }} 50%, 100% {{ opacity: 0; }} }}
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="904" height="234" fill="#000"/>
+  <rect x="0" y="0" width="904" height="234" fill="#FFFDF5" stroke="#000" stroke-width="4"/>
+  <rect x="0" y="0" width="904" height="234" fill="url(#log-grid)"/>
+
+  <rect x="0" y="0" width="904" height="42" fill="#23A094" stroke="#000" stroke-width="3"/>
+  <rect x="0" y="0" width="14" height="42" fill="#FF2A85"/>
+  <text x="28" y="27" font-family="'Space Mono', monospace" font-size="14" font-weight="900" fill="#000" letter-spacing="1.5">▮ SYSTEM LOG // 受信ログ × COMMIT RHYTHM</text>
+  <rect x="736" y="9" width="152" height="24" fill="#000"/>
+  <circle cx="754" cy="21" r="4" fill="#00F5A0">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="768" y="25" font-family="'Space Mono', monospace" font-size="11" font-weight="900" fill="#00F5A0" letter-spacing="1.2">LIVE FEED</text>
+
+  <line x1="548" y1="60" x2="548" y2="214" stroke="#000" stroke-width="2" opacity="0.12"/>
+
+  <text x="28" y="72" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#FF2A85" letter-spacing="1.6">RECENT TRANSMISSIONS</text>
+  {''.join(log_lines)}
+  <text x="28" y="190" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">&gt; _</text>
+  <rect x="56" y="180" width="7" height="12" fill="#FF2A85" class="log-caret"/>
+  <text x="28" y="212" font-family="'Space Mono', monospace" font-size="9" font-weight="700" fill="#888">synced daily 06:00 UTC · last {len(data.get('events', []))} events</text>
+
+  <text x="576" y="72" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#4D96FF" letter-spacing="1.6">COMMIT RHYTHM // 24H (WIB / UTC+7)</text>
+  <line x1="576" y1="200" x2="876" y2="200" stroke="#000" stroke-width="2"/>
+  <line x1="576" y1="150" x2="876" y2="150" stroke="#000" stroke-dasharray="4,4" stroke-width="1" opacity="0.18"/>
+  <line x1="576" y1="100" x2="876" y2="100" stroke="#000" stroke-dasharray="4,4" stroke-width="1" opacity="0.18"/>
+  {''.join(bars)}
+  {''.join(ticks)}
+  <text x="876" y="92" text-anchor="end" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#000">PEAK {peak_at:02d}:00 · {peak_all} COMMITS</text>
+</svg>"""
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(svg)
+    print(f"Wrote {output_path}")
+
+
 def main():
     print("Collecting GitHub data for Ygfas...")
     data = get_stats_data()
@@ -435,6 +571,7 @@ def main():
     generate_github_stats_svg(data, "assets/github-stats.svg")
     generate_top_langs_svg(data, "assets/top-langs.svg")
     generate_activity_graph_svg(data, "assets/activity-graph.svg")
+    generate_system_log_svg(data, "assets/system-log.svg")
     print("All assets generated successfully!")
 
 if __name__ == "__main__":

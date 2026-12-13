@@ -189,6 +189,16 @@ terminal_command: "Warping with Starship & Zsh"
 
 <br/>
 
+<!-- ================= 09b. SYSTEM LOG + COMMIT RHYTHM ================= -->
+<div align="center">
+
+<!-- Custom Dynamic Neo-Brutalism live feed + 24h commit rhythm -->
+<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/system-log.svg" width="100%" alt="System Log and 24h Commit Rhythm" />
+
+</div>
+
+<br/>
+
 <!-- ================= 10. SECTION: CONTRIBUTION SNAKE ================= -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/section-snake.svg" alt="Contribution Snake Section" />
