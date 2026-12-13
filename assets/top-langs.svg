@@ -27,7 +27,7 @@
   <g transform="translate(24, 60)">
     <rect x="-2" y="-2" width="390" height="18" fill="#000"/>
     <g>
-      <rect x="0.0" y="0" width="283.8" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="283.8" y="0" width="36.6" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="320.5" y="0" width="35.3" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="355.8" y="0" width="13.4" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="369.2" y="0" width="5.6" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
+      <rect x="0.0" y="0" width="282.2" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="282.2" y="0" width="36.4" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="318.7" y="0" width="35.1" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="353.8" y="0" width="13.4" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="367.2" y="0" width="5.5" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
     </g>
   </g>
 
@@ -39,7 +39,7 @@
         JavaScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        73.5%
+        73.1%
       </text>
     </g>
     <g transform="translate(230, 100)">
@@ -48,7 +48,7 @@
         HTML
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        9.5%
+        9.4%
       </text>
     </g>
     <g transform="translate(24, 134)">
@@ -57,7 +57,7 @@
         TypeScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        9.2%
+        9.1%
       </text>
     </g>
     <g transform="translate(230, 134)">
@@ -80,42 +80,42 @@
     </g>
 
   <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
-  <defs><clipPath id="sakura-clip-450x230"><rect x="0" y="0" width="450.0" height="230.0"/></clipPath></defs>
+  <defs><clipPath id="sakura-clip-450x230"><rect x="0" y="0" width="450" height="230"/></clipPath></defs>
   <g clip-path="url(#sakura-clip-450x230)">
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="146 -14; 90 246" dur="10.8s" begin="-0.8s" repeatCount="indefinite"/>
+        values="17 -14; 48 246" dur="8.2s" begin="-3.8s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.7s" begin="-0.8s" repeatCount="indefinite" direction="normal"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.4s" begin="-3.8s" repeatCount="indefinite" direction="normal"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.0)"/>
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.24)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="26 -14; 27 246" dur="7.7s" begin="-3.3s" repeatCount="indefinite"/>
+        values="204 -14; 204 246" dur="7.6s" begin="-3.3s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.3s" begin="-3.3s" repeatCount="indefinite" direction="reverse"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.9s" begin="-3.3s" repeatCount="indefinite" direction="reverse"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.85)"/>
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.27)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="191 -14; 243 246" dur="8.1s" begin="-1.8s" repeatCount="indefinite"/>
+        values="246 -14; 287 246" dur="9.7s" begin="-1.7s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.1s" begin="-1.8s" repeatCount="indefinite" direction="normal"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.3s" begin="-1.7s" repeatCount="indefinite" direction="normal"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.32)"/>
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.25)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="260 -14; 243 246" dur="12.4s" begin="-0.6s" repeatCount="indefinite"/>
+        values="169 -14; 104 246" dur="10.1s" begin="-5.0s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.3s" begin="-0.6s" repeatCount="indefinite" direction="reverse"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.9s" begin="-5.0s" repeatCount="indefinite" direction="reverse"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.96)"/>
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.13)"/>
       </g>
     </g>
   </g>

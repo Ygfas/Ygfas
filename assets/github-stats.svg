@@ -49,7 +49,7 @@
       Total Commits:
     </text>
     <text x="220" y="16" font-family="'Space Mono', monospace" font-size="15" font-weight="900" fill="#FF2A85">
-      192
+      201
     </text>
   </g>
 
@@ -117,42 +117,42 @@
   </g>
 
   <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
-  <defs><clipPath id="sakura-clip-450x230"><rect x="0" y="0" width="450.0" height="230.0"/></clipPath></defs>
+  <defs><clipPath id="sakura-clip-450x230"><rect x="0" y="0" width="450" height="230"/></clipPath></defs>
   <g clip-path="url(#sakura-clip-450x230)">
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="146 -14; 90 246" dur="10.8s" begin="-0.8s" repeatCount="indefinite"/>
+        values="6 -14; -56 246" dur="9.5s" begin="-6.5s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.7s" begin="-0.8s" repeatCount="indefinite" direction="normal"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.7s" begin="-6.5s" repeatCount="indefinite" direction="normal"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.0)"/>
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.86)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="26 -14; 27 246" dur="7.7s" begin="-3.3s" repeatCount="indefinite"/>
+        values="104 -14; 145 246" dur="8.2s" begin="-6.1s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.3s" begin="-3.3s" repeatCount="indefinite" direction="reverse"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.3s" begin="-6.1s" repeatCount="indefinite" direction="reverse"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.85)"/>
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.88)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="191 -14; 243 246" dur="8.1s" begin="-1.8s" repeatCount="indefinite"/>
+        values="241 -14; 233 246" dur="9.6s" begin="-9.6s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.1s" begin="-1.8s" repeatCount="indefinite" direction="normal"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.5s" begin="-9.6s" repeatCount="indefinite" direction="normal"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.32)"/>
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.81)"/>
       </g>
     </g>
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="260 -14; 243 246" dur="12.4s" begin="-0.6s" repeatCount="indefinite"/>
+        values="423 -14; 407 246" dur="8.5s" begin="-2.8s" repeatCount="indefinite"/>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.3s" begin="-0.6s" repeatCount="indefinite" direction="reverse"/>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="5.8s" begin="-2.8s" repeatCount="indefinite" direction="reverse"/>
         <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
-              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.96)"/>
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.33)"/>
       </g>
     </g>
   </g>
