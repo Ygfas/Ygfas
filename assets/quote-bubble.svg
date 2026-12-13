@@ -1,0 +1,132 @@
+<svg width="100%" viewBox="0 0 920 150" xmlns="http://www.w3.org/2000/svg" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="qb-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.3" fill="#000" opacity="0.10"/>
+    </pattern>
+    <style>
+      .qb-item { animation: qbCycle 12s linear infinite; }
+      .qb-2 { animation-delay: -4s; }
+      .qb-3 { animation-delay: -8s; }
+      .qb-dot { animation: qbPulse 12s linear infinite; }
+      .qb-caret { animation: qbBlink 1s steps(1) infinite; }
+      @keyframes qbCycle {
+        0%, 28% { opacity: 1; }
+        33%, 97% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes qbPulse {
+        0%, 28% { opacity: 1; }
+        33%, 100% { opacity: 0.25; }
+      }
+      @keyframes qbBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="920" height="150" fill="#FFFDF5"/>
+  <rect width="920" height="150" fill="url(#qb-dots)"/>
+
+  <!-- Hard shadow + bubble -->
+  <rect x="34" y="24" width="852" height="104" fill="#000"/>
+  <rect x="26" y="16" width="852" height="104" fill="#FFFDF5" stroke="#000" stroke-width="4"/>
+  <!-- Manga tail -->
+  <polygon points="112,120 150,120 116,146" fill="#FFFDF5" stroke="#000" stroke-width="4"/>
+  <rect x="120" y="112" width="26" height="10" fill="#FFFDF5"/>
+
+  <!-- Left accent -->
+  <rect x="26" y="16" width="12" height="104" fill="#FF2A85" stroke="#000" stroke-width="3"/>
+  <rect x="26" y="16" width="12" height="35" fill="#FFDE00" stroke="#000" stroke-width="3"/>
+
+  <!-- Header tag -->
+  <rect x="54" y="24" width="196" height="20" fill="#000"/>
+  <text x="64" y="38" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" letter-spacing="1.6">AUTO // QUOTE VAULT</text>
+
+  <!-- Quote 1 -->
+  <g class="qb-item">
+    <text x="54" y="76" font-size="20" font-weight="900" fill="#000">「過去を忘れるな、未来を恐れるな。」</text>
+    <text x="54" y="104" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#555">Never forget the past, never fear the future.</text>
+  </g>
+
+  <!-- Quote 2 -->
+  <g class="qb-item qb-2" opacity="0">
+    <text x="54" y="76" font-size="20" font-weight="900" fill="#000">「コードは嘘をつかない。」</text>
+    <text x="54" y="104" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#555">Code doesn't lie — it only tells you where you were lazy.</text>
+  </g>
+
+  <!-- Quote 3 -->
+  <g class="qb-item qb-3" opacity="0">
+    <text x="54" y="76" font-size="20" font-weight="900" fill="#000">「まだ足りない、もっと上へ。」</text>
+    <text x="54" y="104" font-family="'Space Mono', monospace" font-size="12" font-weight="700" fill="#555">Not enough yet — build higher, ship further.</text>
+  </g>
+
+  <!-- Blinking caret -->
+  <rect x="840" y="92" width="8" height="14" fill="#FF2A85" class="qb-caret"/>
+
+  <!-- Phase dots -->
+  <g transform="translate(806, 116)">
+    <rect class="qb-dot" x="0" y="0" width="10" height="4" fill="#FF2A85" stroke="#000" stroke-width="1.5"/>
+    <rect class="qb-dot qb-2" x="15" y="0" width="10" height="4" fill="#4D96FF" stroke="#000" stroke-width="1.5"/>
+    <rect class="qb-dot qb-3" x="30" y="0" width="10" height="4" fill="#23A094" stroke="#000" stroke-width="1.5"/>
+  </g>
+
+  <!-- sakura-layer:v1 :: ambient fall, clipped, topmost -->
+  <defs><clipPath id="sakura-clip-920x150"><rect x="0" y="0" width="920.0" height="150.0"/></clipPath></defs>
+  <g clip-path="url(#sakura-clip-920x150)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="298 -14; 242 166" dur="10.8s" begin="-0.8s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6.7s" begin="-0.8s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.0)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="53 -14; 54 166" dur="7.7s" begin="-3.3s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.3s" begin="-3.3s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.85)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="391 -14; 443 166" dur="8.1s" begin="-1.8s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="7.1s" begin="-1.8s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.32)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="531 -14; 514 166" dur="12.4s" begin="-0.6s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="8.3s" begin="-0.6s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF90E8" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.96)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="133 -14; 72 166" dur="9.0s" begin="-7.3s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.9s" begin="-7.3s" repeatCount="indefinite" direction="normal"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FF2A85" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(1.12)"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="588 -14; 568 166" dur="10.2s" begin="-0.6s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4.3s" begin="-0.6s" repeatCount="indefinite" direction="reverse"/>
+        <path d="M 0 -7 C 4.5 -7 7.5 -3.5 6 0 C 4.8 2.8 1.6 3.4 0 6.5 C -1.6 3.4 -4.8 2.8 -6 0 C -7.5 -3.5 -4.5 -7 0 -7 Z"
+              fill="#FFC2E2" stroke="#000" stroke-width="1.1" stroke-opacity="0.5" opacity="0.72" transform="scale(0.91)"/>
+      </g>
+    </g>
+  </g>
+</svg>

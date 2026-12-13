@@ -10,7 +10,7 @@
 
 <!-- ================= 02. DYNAMIC NEOBRUTALIST TYPING HUD ================= -->
 <a href="#user-content--about-me">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2800&pause=1000&color=000000&background=FFDE00&center=true&vCenter=true&width=820&height=48&lines=%E2%9A%A1+FRONTEND+DEVELOPER+%26+CREATIVE+UI+ARCHITECT;%F0%9F%8C%B8+CRAFTING+ANIME-THEMED+INTERACTIVE+WEB+EXPERIENCES;%F0%9F%9A%80+REACT+%E2%80%A2+NEXT.JS+%E2%80%A2+TAILWIND+%E2%80%A2+THREE.JS;%E2%9C%A8+%22THE+CODE+YOU+WRITE+TODAY+IS+THE+LEGACY+YOU+LEAVE+TOMORROW%22" alt="Typing SVG Banner" />
+  <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/typing-hud.svg" alt="Typing HUD Banner" width="100%" />
 </a>
 
 <br/><br/>
@@ -235,6 +235,15 @@ terminal_command: "Warping with Starship & Zsh"
 <img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/anime-character.svg" alt="YGFAS Anime Cyber Character Card" width="100%" />
 
 </details>
+
+<br/>
+
+<!-- ================= 10c. QUOTE VAULT (auto-cycling) ================= -->
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Ygfas/Ygfas/main/assets/quote-bubble.svg" width="100%" alt="Auto-cycling anime quote vault" />
+
+</div>
 
 <br/>
 
