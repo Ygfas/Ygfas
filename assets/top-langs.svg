@@ -27,7 +27,7 @@
   <g transform="translate(24, 60)">
     <rect x="-2" y="-2" width="390" height="18" fill="#000"/>
     <g>
-      <rect x="0.0" y="0" width="318.6" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="318.6" y="0" width="22.6" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="341.2" y="0" width="22.3" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="363.5" y="0" width="9.7" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="373.1" y="0" width="3.8" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
+      <rect x="0.0" y="0" width="320.4" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="320.4" y="0" width="21.9" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="342.4" y="0" width="21.7" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="364.1" y="0" width="9.4" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="373.5" y="0" width="3.7" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
     </g>
   </g>
 
@@ -39,7 +39,7 @@
         JavaScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        82.5%
+        83.0%
       </text>
     </g>
     <g transform="translate(230, 100)">
@@ -48,7 +48,7 @@
         TypeScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        5.8%
+        5.7%
       </text>
     </g>
     <g transform="translate(24, 134)">
@@ -57,7 +57,7 @@
         HTML
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        5.8%
+        5.6%
       </text>
     </g>
     <g transform="translate(230, 134)">
@@ -66,7 +66,7 @@
         CSS
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        2.5%
+        2.4%
       </text>
     </g>
     <g transform="translate(24, 168)">
