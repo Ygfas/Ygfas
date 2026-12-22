@@ -28,7 +28,7 @@
   
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.00s" fill="freeze"/>
-      <text x="28" y="104" font-family="'Space Mono', monospace" font-size="12.5" font-weight="900" fill="#000">▸ VersePhone</text>
+      <text x="28" y="104" font-family="'Space Mono', monospace" font-size="12.5" font-weight="900" fill="#000">▸ VersePhone-mobile</text>
       <rect x="288" y="92" width="88" height="17" fill="#000"/>
       <text x="332" y="104" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" text-anchor="middle">PUSH</text>
       <text x="470" y="104" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-1d</text>
@@ -38,18 +38,18 @@
       <text x="28" y="132" font-family="'Space Mono', monospace" font-size="12.5" font-weight="900" fill="#000">▸ VersePhone-mobile</text>
       <rect x="288" y="120" width="88" height="17" fill="#000"/>
       <text x="332" y="132" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" text-anchor="middle">PUSH</text>
-      <text x="470" y="132" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-1d</text>
+      <text x="470" y="132" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-2d</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.30s" fill="freeze"/>
       <text x="28" y="160" font-family="'Space Mono', monospace" font-size="12.5" font-weight="900" fill="#000">▸ VersePhone</text>
       <rect x="288" y="148" width="88" height="17" fill="#000"/>
       <text x="332" y="160" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#00F5A0" text-anchor="middle">PUSH</text>
-      <text x="470" y="160" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-1d</text>
+      <text x="470" y="160" font-family="'Space Mono', monospace" font-size="10" font-weight="700" fill="#555">-2d</text>
     </g>
   <text x="28" y="190" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">&gt; _</text>
   <rect x="56" y="180" width="7" height="12" fill="#FF2A85" class="log-caret"/>
-  <text x="28" y="212" font-family="'Space Mono', monospace" font-size="9" font-weight="700" fill="#888">synced daily 06:00 UTC · last 46 events</text>
+  <text x="28" y="212" font-family="'Space Mono', monospace" font-size="9" font-weight="700" fill="#888">synced daily 06:00 UTC · last 48 events</text>
 
   <text x="576" y="72" font-family="'Space Mono', monospace" font-size="10" font-weight="900" fill="#4D96FF" letter-spacing="1.6">COMMIT RHYTHM // 24H (WIB / UTC+7)</text>
   <line x1="576" y1="200" x2="876" y2="200" stroke="#000" stroke-width="2"/>
@@ -141,8 +141,8 @@
       <animate attributeName="y" from="200" to="149" dur="0.5s" begin="0.40s" fill="freeze"/>
     </rect>
     <rect x="840.6" y="200" width="10" height="0" fill="#FF2A85" stroke="#000" stroke-width="1.6">
-      <animate attributeName="height" from="0" to="60" dur="0.5s" begin="0.42s" fill="freeze"/>
-      <animate attributeName="y" from="200" to="140" dur="0.5s" begin="0.42s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="62" dur="0.5s" begin="0.42s" fill="freeze"/>
+      <animate attributeName="y" from="200" to="138" dur="0.5s" begin="0.42s" fill="freeze"/>
     </rect>
     <rect x="853.2" y="200" width="10" height="0" fill="#FF2A85" stroke="#000" stroke-width="1.6">
       <animate attributeName="height" from="0" to="38" dur="0.5s" begin="0.44s" fill="freeze"/>
