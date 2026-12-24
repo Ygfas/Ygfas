@@ -27,7 +27,7 @@
   <g transform="translate(24, 60)">
     <rect x="-2" y="-2" width="390" height="18" fill="#000"/>
     <g>
-      <rect x="0.0" y="0" width="320.8" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="320.8" y="0" width="21.3" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="342.1" y="0" width="21.1" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="363.2" y="0" width="10.7" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="373.9" y="0" width="3.6" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
+      <rect x="0.0" y="0" width="320.8" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="320.8" y="0" width="21.2" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="342.0" y="0" width="21.0" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="363.0" y="0" width="10.9" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="373.9" y="0" width="3.6" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
     </g>
   </g>
 
@@ -57,7 +57,7 @@
         HTML
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        5.5%
+        5.4%
       </text>
     </g>
     <g transform="translate(230, 134)">
