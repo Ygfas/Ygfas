@@ -27,7 +27,7 @@
   <g transform="translate(24, 60)">
     <rect x="-2" y="-2" width="390" height="18" fill="#000"/>
     <g>
-      <rect x="0.0" y="0" width="267.9" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="267.9" y="0" width="68.6" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="336.5" y="0" width="23.3" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="359.7" y="0" width="12.9" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="372.6" y="0" width="3.9" height="14" fill="#00F5A0" stroke="#000" stroke-width="1.5"/>
+      <rect x="0.0" y="0" width="290.4" height="14" fill="#FFE600" stroke="#000" stroke-width="1.5"/><rect x="290.4" y="0" width="54.9" height="14" fill="#4D96FF" stroke="#000" stroke-width="1.5"/><rect x="345.2" y="0" width="18.6" height="14" fill="#FF2A85" stroke="#000" stroke-width="1.5"/><rect x="363.9" y="0" width="10.7" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/><rect x="374.5" y="0" width="3.2" height="14" fill="#FF90E8" stroke="#000" stroke-width="1.5"/>
     </g>
   </g>
 
@@ -39,7 +39,7 @@
         JavaScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        69.4%
+        75.2%
       </text>
     </g>
     <g transform="translate(230, 100)">
@@ -48,7 +48,7 @@
         TypeScript
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        17.8%
+        14.2%
       </text>
     </g>
     <g transform="translate(24, 134)">
@@ -57,7 +57,7 @@
         HTML
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        6.0%
+        4.8%
       </text>
     </g>
     <g transform="translate(230, 134)">
@@ -66,16 +66,16 @@
         CSS
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        3.3%
+        2.8%
       </text>
     </g>
     <g transform="translate(24, 168)">
-      <rect x="0" y="0" width="14" height="14" fill="#00F5A0" stroke="#000" stroke-width="2"/>
+      <rect x="0" y="0" width="14" height="14" fill="#FF90E8" stroke="#000" stroke-width="2"/>
       <text x="22" y="12" font-family="'Space Mono', monospace" font-size="12" font-weight="800" fill="#000">
-        Dart
+        Python
       </text>
       <text x="180" y="12" text-anchor="end" font-family="'Space Mono', monospace" font-size="12" font-weight="900" fill="#000">
-        1.0%
+        0.8%
       </text>
     </g>
 
